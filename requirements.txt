@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+entsoe-py
+openmeteo-requests
+holidays
+torch
+xgboost
+shap
+scikit-learn
+jupyter
+pyarrow
